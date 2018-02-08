@@ -14,7 +14,7 @@ replace == to >=```
 pip3.6 install -r requirements.txt --upgrade
 pip3.6 install --upgrade requests
 ```
-#### Windows specific
+##### Windows example
 ```
 python -m pip install --upgrade pip
 c:\>python -m --upgrade venv c:\path\to\myenv 
