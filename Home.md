@@ -10,7 +10,7 @@ python3.6 -m venv my_env
 #### Upgrade tips
 ```
 pip3.6 list --outdated --format=freeze > requirements.txt
-replace == to >=```
+replace == to >=
 pip3.6 install -r requirements.txt --upgrade
 pip3.6 install --upgrade requests
 ```
